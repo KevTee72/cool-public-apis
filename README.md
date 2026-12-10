@@ -293,3 +293,10 @@ Found an API that made you smile? Open a pull request. The rules are short and l
 Big respect to [public-apis/public-apis](https://github.com/public-apis/public-apis), the giant list that got a whole generation of developers building. This repo is a smaller, opinionated cousin: fewer entries, a live example on every row, and a script to check the list is not lying to you.
 
 Meme courtesy of the internet. Code and list under the [MIT License](LICENSE).
+
+## Related repositories
+
+- [old-school-hacker-codes](https://github.com/KevTee72/old-school-hacker-codes): Old school hacker codes with sources: phreaking tones, modem AT commands, SysRq, Konami and Doom cheats, hexspeak, Jargon File.
+- [static-residential-proxies](https://github.com/KevTee72/static-residential-proxies): Static residential proxies for developers: verify a fixed ISP IP, pin identities to IPs, cap connections, export inventory by API.
+- [how-to-set-up-android-proxy-settings](https://github.com/KevTee72/how-to-set-up-android-proxy-settings): Android proxy settings for WiFi, APN, per app routing, emulator and ADB, with SOCKS5 setup, credential handling and fixes.
+- [best-mcp-servers-for-developers](https://github.com/KevTee72/best-mcp-servers-for-developers): Best MCP servers for developers: 48 maintained Model Context Protocol servers for code, browsers, data and cloud, plus configs.

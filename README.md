@@ -145,7 +145,7 @@ Want the Astronomy Picture of the Day or Mars rover photos? Those live behind th
 | [REST Countries](https://restcountries.com/) | Flags, capitals, currencies, languages and borders | 🆓 | [poke it](https://restcountries.com/v3.1/name/japan) |
 | [Nominatim](https://nominatim.org/) | Turn an address into coordinates and back, using OpenStreetMap | 🆓 | [poke it](https://nominatim.openstreetmap.org/search?q=eiffel+tower&format=json) |
 | [Zippopotam.us](https://www.zippopotam.us/) | Postal code lookups for dozens of countries | 🆓 | [poke it](https://api.zippopotam.us/us/90210) |
-| [Nager.Date](https://date.nager.at/) | Public holidays for more than 100 countries | 🆓 | [poke it](https://date.nager.at/api/v3/PublicHolidays/2026/US) |
+| [Nager.Date](https://date.nager.at/) | Public holidays for more than 100 countries | 🆓 | [poke it](https://date.nager.at/api/v3/PublicHolidays/2027/US) |
 | [TimeAPI](https://timeapi.io/) | Current time by time zone, plus conversions | 🆓 | [poke it](https://timeapi.io/api/Time/current/zone?timeZone=Europe/London) |
 | [ipify](https://www.ipify.org/) | Your public IP address, nothing else | 🆓 | [poke it](https://api.ipify.org?format=json) |
 | [ipapi](https://ipapi.co/) | IP to country, city and time zone | 🆓 | [poke it](https://ipapi.co/json/) |

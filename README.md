@@ -137,6 +137,7 @@ Want the Astronomy Picture of the Day or Mars rover photos? Those live behind th
 | [ExchangeRate open access](https://www.exchangerate-api.com/docs/free) | Daily rates for 160 currencies | 🆓 | [poke it](https://open.er-api.com/v6/latest/USD) |
 | [CoinGecko](https://www.coingecko.com/en/api) | Crypto prices, market caps and history | 🆓 | [poke it](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd) |
 | [Coinbase prices](https://docs.cdp.coinbase.com/coinbase-app/docs/api-prices) | Spot, buy and sell prices for crypto pairs | 🆓 | [poke it](https://api.coinbase.com/v2/prices/BTC-USD/spot) |
+| [Mooncatcher Wire](https://www.mooncatcherwire.com/) | Ranked crypto news board as JSON, refreshed every minute | 🆓 | [poke it](https://www.mooncatcherwire.com/board.json) |
 
 ## Places, countries and time
 
